@@ -1,0 +1,16 @@
+restaurant_id,restaurant_name,cuisine,city,zone,average_prep_time_min,is_active
+R001,Spice Route,North Indian,Chennai,T. Nagar,15,Yes
+R002,Grill Station,North Indian,Chennai,T. Nagar,21,Yes
+R003,Chennai Tiffin,North Indian,Chennai,T. Nagar,28,No
+R004,Wok Express,Desserts,Chennai,Chromepet,14,No
+R005,Wok Express,South Indian,Chennai,Chromepet,22,Yes
+R006,Wok Express,North Indian,Chennai,Adyar,29,No
+R007,Grill Station,South Indian,Chennai,Tambaram,14,Yes
+R008,Grill Station,South Indian,Chennai,Porur,30,Yes
+R009,The Pizza Hub,North Indian,Chennai,Chromepet,21,Yes
+R010,Madras Meals,Chinese,Chennai,Anna Nagar,33,Yes
+R011,Spice Route 11,Chinese,Chennai,OMR,31,Yes
+R012,Urban Biryani 12,Desserts,Chennai,Velachery,17,No
+R013,Madras Meals 13,North Indian,Chennai,Porur,25,Yes
+R014,Wok Express 14,North Indian,Chennai,Tambaram,24,Yes
+R015,Curry House 15,North Indian,Chennai,Anna Nagar,26,Yes
